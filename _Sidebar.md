@@ -23,5 +23,5 @@
 ### Code & Research 🔎
 
 ### Log & Reflection 🙇 
-- [Daily Logs](https://github.com/ninoschelcher/functional-programming/wiki/Daily-Logs1)
+- [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs1)
 
