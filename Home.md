@@ -1,1 +1,5 @@
-Welcome to the frontend-data wiki!
+### Assignment 📄 
+
+### Code & Research 🔎
+
+### Log & Reflection 🙇 
