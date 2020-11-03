@@ -12,7 +12,7 @@
 - [Fetching & Cleaning RDW Datasets](https://github.com/ninoschelcher/frontend-data/wiki/Fetching-&-Cleaning-RDW-Datasets)
 
 ### Log & Reflection 🙇 
-- [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs)
+- [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs1)
 - [Reflection]()
 
 ## Frontend Data
@@ -23,5 +23,5 @@
 ### Code & Research 🔎
 
 ### Log & Reflection 🙇 
-- [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs1)
+- [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs)
 
