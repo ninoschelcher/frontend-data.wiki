@@ -8,7 +8,7 @@ After 2 weeks it's on to the next subject. The day started with a kick-off, afte
 I have mixed feelings about this day because everytime i got into my comfy zone after a lecture, a new lecture had already begun which was a bit frustrating.
 
 ### Tuesday
-After getting an introduction to d3 on Monday I continued with the d3 course from Curran. After the second exercise I thought it was time to do something with d3 related to my own concept. Since i'm going with a map I was looking for a good map. After a while I found a really good map from [the amsterdam geodata website](https://maps.amsterdam.nl/open_geodata/?k=202). This gave me a good push into building a static visualization. 
+After getting an introduction to d3 on Monday I continued with the d3 course from Curran. After the second exercise I thought it was time to do something with d3 related to my own concept. Since i'm going with a map I was looking for a good map. After a while I found a really good map from [the amsterdam geodata website](https://maps.amsterdam.nl/open_geodata/?k=202). This gave me a good push into building a static visualization. Later in the afternoon we got a good lecture about joining multiple datasets together which would cost me a lot of time.
 
 ### Wednesday
 
