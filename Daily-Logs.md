@@ -16,7 +16,7 @@ After the lecture I implemented that straight away so I could put more data into
 
 
 ### Wednesday
-
+I don't even know where to start, my internet wasn't on my side today.
 
 ### Thursday
 
