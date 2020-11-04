@@ -18,7 +18,7 @@
 ## Frontend Data
 
 ### Assignment 📄 
-
+- [New sketches for concept]()
 
 ### Code & Research 🔎
 
