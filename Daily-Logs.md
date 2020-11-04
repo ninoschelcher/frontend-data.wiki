@@ -16,7 +16,7 @@ After the lecture I implemented that straight away so I could put more data into
 
 
 ### Wednesday
-I don't even know where to start, my internet wasn't on my side today.
+I don't even know where to start, my internet wasn't on my side today. After the kick-off lecture I went on with the d3 visualization course from curran, I had bad internet for 2/3 hours which didn't really help with continuing to work. I decided to sketch a bit more for my concept so I have something prepared for the feedback from The Volkskrant.
 
 ### Thursday
 
