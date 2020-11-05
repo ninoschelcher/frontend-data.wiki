@@ -19,7 +19,7 @@
 
 ### Assignment 📄 
 - [New sketches for concept]()
-- [Volkskrant Feedback]()
+- [Volkskrant Feedback](https://github.com/ninoschelcher/frontend-data/wiki/Volkskrant-Feedback)
 
 ### Code & Research 🔎
 
