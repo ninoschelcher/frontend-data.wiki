@@ -19,6 +19,7 @@
 
 ### Assignment 📄 
 - [New sketches for concept]()
+- [Volkskrant Feedback]()
 
 ### Code & Research 🔎
 
