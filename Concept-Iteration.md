@@ -4,3 +4,28 @@ I decided to brainstorm for new research questions I could use. But this time I 
 
 So I turned this thought into a research question:
 # How many bikes could fit in all parking spots in Amsterdam parking garages? 
+
+### I set up the following sub questions for myself that could be answered with the dataset:
+- Where are the parking garages in Amsterdam?
+- What is the capacity of each parking garage?
+
+### Questions I need to answer without the datasets
+- How big is the average car parking spot?
+- How long and wide is the average bicycle?
+
+### External Datasets?
+- [Amsterdam parking spaces](https://map.data.amsterdam.nl/maps/parkeervakken?REQUEST=Getfeature&VERSION=1.1.0&SERVICE=wfs&TYPENAME=alle_parkeervakken&outputformat=geojson) — This might come in handy if I wanted to use the parking spaces on the street instead of a parking garage because its more relevant to the cyclists who want to park their bike close to home.
+
+### Abstract description of 'process'
+- A geographical map to show the places where the parking spots are. (I already have this)
+- Bar Chart/Circular Bar Plot/Circular Packing that shows the capacities of all garages in Amsterdam.
+- SVG drawing off a parking spot with the width and height, and how many bikes could fit in one spot.
+- Final visualization to show how many bikes could fit in all the garages
+
+### Sketches 
+
+### Interactions and Transitions
+It would be a nice idea to turn this into a datastory with different graphs that transitions from the car to the bicycle.
+
+### Extra additions
+- Maybe only show the spots where its really busy with cars in Amsterdam, for example the centre, what would that look like?
