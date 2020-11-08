@@ -13,7 +13,7 @@ I've also written down some sub questions that are required to answer this quest
    - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34/data) — Geographical data about the specific parking garages.
 
 - **Variables:**
-   - **AreaDesc** – Description/name of parking garage (text)
+   - **AreaDesc** — Description/name of parking garage (text)
    - **Location** — Data that consists of Latitude and Longitude (number)
    - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
@@ -23,27 +23,31 @@ I've also written down some sub questions that are required to answer this quest
   - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34/data) — Geographical data about the specific parking garages.
 
 - **Variables:**
-  - **Capacity** – Amount of charging points in a garage (number)
+  - **Capacity** — Amount of charging points in a garage (number)
   - **Location** — Data that consists of Latitude and Longitude (number)
   - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### Questions I need to answer without the datasets
-- How big is the average car parking spot?
-- How long and wide is the average bicycle?
+- How big is the average car parking spot? — Required to calculate/visualize how many bikes could fit in a parking spot.
+- How long and wide is the average bicycle? —
 
 ### External Datasets?
 - [Amsterdam parking spaces](https://map.data.amsterdam.nl/maps/parkeervakken?REQUEST=Getfeature&VERSION=1.1.0&SERVICE=wfs&TYPENAME=alle_parkeervakken&outputformat=geojson) — This might come in handy if I wanted to use the parking spaces on the street instead of a parking garage because its more relevant to the cyclists who want to park their bike close to home.
 
 ### Abstract description of 'process'
 - A geographical map to show the places where the parking spots are. (I already have this)
-- Bar Chart/Circular Bar Plot/Circular Packing that shows the capacities of all garages in Amsterdam.
+- Bar Chart/Circular Bar Plot/Circular Packing that shows the capacities of all parking garages in Amsterdam.
 - SVG drawing off a parking spot with the width and height, and how many bikes could fit in one spot.
 - Final visualization to show how many bikes could fit in all the garages
 
 ### Sketches 
 
 ### Interactions and Transitions
-It would be a nice idea to turn this into a datastory with different graphs that transitions from the car to the bicycle.
+- It would be a nice idea to turn this into a datastory with different graphs that transitions from the car to the bicycle.
+- Definitely some fancy bike transitions.
+- Animate the parking spot together with the bikes.
+- Driving car animation?
+- Don't think I could make a car with SVG 
 
 ### Extra additions
 - Maybe only show the spots where its really busy with cars in Amsterdam, for example the centre, what would that look like?
