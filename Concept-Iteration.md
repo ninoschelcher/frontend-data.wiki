@@ -5,9 +5,27 @@ I decided to brainstorm for new research questions I could use. But this time I 
 So I turned this thought into a research question:
 # How many bikes could fit in all parking spots in Amsterdam parking garages? 
 
-### I set up the following sub questions for myself that could be answered with the dataset:
-- Where are the parking garages in Amsterdam?
-- What is the capacity of each parking garage?
+I've also written down some sub questions that are required to answer this question
+
+##  Where are the parking garages in Amsterdam?
+**Datasets:**
+  - Specificatie Parkeergebied — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
+  - GEO Parkeer Garages — Geographical data about the specific parking garages.
+
+**Variables:**
+ - **AreaDesc** – Description/name of parking garage (text)
+ - **Location** — Data that consists of Latitude and Longitude (number)
+ - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
+
+## What is the capacity of each parking garage?
+**Datasets:**
+  - Specificatie Parkeergebied — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
+  - GEO Parkeer Garages — Geographical data about the specific parking garages.
+
+**Variables:**
+ - **Capacity** – Amount of charging points in a garage (number)
+ - **Location** — Data that consists of Latitude and Longitude (number)
+ - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### Questions I need to answer without the datasets
 - How big is the average car parking spot?
