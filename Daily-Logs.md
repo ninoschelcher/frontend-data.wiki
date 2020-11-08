@@ -22,7 +22,7 @@ I don't even know where to start, my internet wasn't on my side today. After the
 I was a bit stressed for the presentations for The Volkskrant to be honest, in the morning I 'finished' up the part I wanted to show to The Volkskrant. As I already stated in [volkskrant feedback](https://github.com/ninoschelcher/frontend-data/wiki/Volkskrant-Feedback) I was a bit lost after the presentation. It didn't go bad but I felt like I needed to take such a big step back that I might as well change up my whole concept. The rest of the day I didn't really do anything because of this. Maybe I should've known this a week earlier but I am glad I found out now.
 
 ### Friday
-
+On Friday I had a fresh day for figuring out what to do with my concept. I had a talk with Laurens in the morning about where and what I could do next, after that talk I spend the afternoon brainstorming on new research questions for my concept which can be found [here](https://github.com/ninoschelcher/frontend-data/wiki/Concept-Iteration). I was actually very happy with my progress at the end of the day and it gave me a feeling I had a direction to go to.
 
 # Week 2
 
