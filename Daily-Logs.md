@@ -16,9 +16,10 @@ After the lecture I implemented that straight away so I could put more data into
 
 
 ### Wednesday
-I don't even know where to start, my internet wasn't on my side today. After the kick-off lecture I went on with the d3 visualization course from curran, I had bad internet for 2/3 hours which didn't really help with continuing to work. I decided to sketch a bit more for my concept so I have something prepared for the feedback from The Volkskrant.
+I don't even know where to start, my internet wasn't on my side today. After the kick-off lecture I went on with the d3 visualization course from Curran, I had bad internet for 2/3 hours which didn't really help with continuing to work. I decided to sketch a bit more for my concept so I have something prepared for the feedback from The Volkskrant.
 
 ### Thursday
+I was a bit stressed for the presentations for The Volkskrant to be honest, in the morning I 'finished' up the part I wanted to show to The Volkskrant. As I already stated in [volkskrant feedback](https://github.com/ninoschelcher/frontend-data/wiki/Volkskrant-Feedback) I was a bit lost after the presentation. It didn't go bad but I felt like I needed to take such a big step back that I might as well change up my whole concept. The rest of the day I didn't really do anything because of this. Maybe I should've known this a week earlier but I am glad I found out now.
 
 ### Friday
 
