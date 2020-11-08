@@ -41,6 +41,10 @@ I've also written down some sub questions that are required to answer this quest
 - Final visualization to show how many bikes could fit in all the garages
 
 ### Sketches 
+![](https://github.com/ninoschelcher/frontend-data/blob/main/wiki_media/intro.png)
+![](https://github.com/ninoschelcher/frontend-data/blob/main/wiki_media/locations.png)
+![](https://github.com/ninoschelcher/frontend-data/blob/main/wiki_media/capacity.png)
+![](https://github.com/ninoschelcher/frontend-data/blob/main/wiki_media/spot.png)
 
 ### Interactions and Transitions
 - It would be a nice idea to turn this into a datastory with different graphs that transitions from the car to the bicycle.
