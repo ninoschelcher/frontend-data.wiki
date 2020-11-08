@@ -13,3 +13,5 @@ const div = d3.select('#section1')
 Append 
 
 ### Attribute
+
+## Data, Enter & Update
