@@ -8,24 +8,24 @@ So I turned this thought into a research question:
 I've also written down some sub questions that are required to answer this question
 
 ##  Where are the parking garages in Amsterdam?
-**Datasets:**
-  - Specificatie Parkeergebied — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
-  - GEO Parkeer Garages — Geographical data about the specific parking garages.
+- **Datasets:**
+   - [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s/) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
+   - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34/data) — Geographical data about the specific parking garages.
 
-**Variables:**
- - **AreaDesc** – Description/name of parking garage (text)
- - **Location** — Data that consists of Latitude and Longitude (number)
- - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
+- **Variables:**
+   - **AreaDesc** – Description/name of parking garage (text)
+   - **Location** — Data that consists of Latitude and Longitude (number)
+   - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ## What is the capacity of each parking garage?
-**Datasets:**
-  - Specificatie Parkeergebied — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
-  - GEO Parkeer Garages — Geographical data about the specific parking garages.
+- **Datasets:**
+  - [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s/) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
+  - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34/data) — Geographical data about the specific parking garages.
 
-**Variables:**
- - **Capacity** – Amount of charging points in a garage (number)
- - **Location** — Data that consists of Latitude and Longitude (number)
- - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
+- **Variables:**
+  - **Capacity** – Amount of charging points in a garage (number)
+  - **Location** — Data that consists of Latitude and Longitude (number)
+  - **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### Questions I need to answer without the datasets
 - How big is the average car parking spot?
