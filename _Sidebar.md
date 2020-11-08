@@ -23,6 +23,7 @@
 - [Concept Iteration](https://github.com/ninoschelcher/frontend-data/wiki/Concept-Iteration)
 
 ### Code & Research 🔎
+- [D3 Learnings](https://github.com/ninoschelcher/frontend-data/wiki/D3-Learnings)
 
 ### Log & Reflection 🙇 
 - [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs)
