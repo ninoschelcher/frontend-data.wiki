@@ -8,7 +8,7 @@ const dataset = ["2","8","3","5","7",]
 
 d3.select('body')
   .selectAll('div')
-  .data(dataset)
+  .data(dataset) // use data from dataset
   .enter()
   .append('div'); //D3 now created 5 div's based on the dataset that has been entered.
 ```
