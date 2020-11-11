@@ -23,7 +23,7 @@
 - [Concept Iteration](https://github.com/ninoschelcher/frontend-data/wiki/Concept-Iteration)
 
 ### Code & Research 🔎
-- [Enter, Exit, Remove](https://github.com/ninoschelcher/frontend-data/wiki/D3-Learnings)
+- [Enter, Exit, Remove](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
 ### Log & Reflection 🙇 
 - [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs)
