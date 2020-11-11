@@ -2,6 +2,6 @@ Within D3
 
 ## Enter
 
-## Exit 
+## Update 
 
-## Remove
+## Exit & Remove
