@@ -22,5 +22,9 @@ To make any type of static visualization you already had use `.enter()` to make 
 
 Luckily the lecture from Laurens about interactivity in a visualization helped me a lot in making it possible to add some filtering interactivity in my own visualization. 
 
-So, in my visualization I have an option to change the chart based on the minimal capacity of a garage you wanna see. That is possible with a input field.
+So, in my visualization I have an option to change the chart based on the minimal capacity of a garage you wanna see. That is possible with an input field. What I needed first was an input field that detected change.
+
+```javascript 
+  const minCapacity = d3.select("#mincapacity").on("change", filterCapacity);
+```
 
