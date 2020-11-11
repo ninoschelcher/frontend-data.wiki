@@ -16,6 +16,7 @@ d3.select('body')
 
 
 ### Exit & Remove
-I didn't really experiment or work with 
 
 ## How did I apply it?
+To make any type of static visualization you already had use `.enter()` to make sure the data from the datasets is being put into the dom. So that wasn't really the hardest thing to do. But after I wanted to add more interaction by filtering out data based on certain inputs I knew I had to do something with an update pattern to change the data based on user input.
+
