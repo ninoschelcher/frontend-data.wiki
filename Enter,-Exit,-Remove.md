@@ -1,7 +1,7 @@
 If you want more interactivity by changing the shown data in your d3 visualization there are a few steps required to change the shown data. This is made possible by the general update pattern that can be used.
  
 ### Enter
-So, what enter does is basically indicate that new elements will be added to the current selection, which in the case under are the div's. Without .data() first, enter won't do anything.
+So, what enter does is basically indicate that new elements will be added to the current selection, which in the case under are the div's. Without `.data()` first, enter won't do anything. And what has to follow after `.enter()` is `append()`.
 
 ```javascript
 
