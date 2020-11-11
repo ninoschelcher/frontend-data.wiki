@@ -20,3 +20,5 @@ d3.select('body')
 ## How did I apply it?
 To make any type of static visualization you already had use `.enter()` to make sure the data from the datasets is being put into the dom. So that wasn't really the hardest thing to do. But after I wanted to add more interaction by filtering out data based on certain inputs I knew I had to do something with an update pattern to change the data based on user input.
 
+Luckily the lecture from Laurens about interactivity in a visualization helped me a lot in making it possible to add some filtering interactivity in my own visualization. 
+
