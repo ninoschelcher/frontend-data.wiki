@@ -46,5 +46,12 @@ I also needed a function to handle the change and do something with the data in 
     });
 ```
 
-What the first part of the function does is put the value from the input in a variable. It later filters over the data and only returns the entries that have a parking capacity that is higher/equal than what the user put in the input field.
+What the first part of the function does is put the value from the input in a variable. It later filters over the data and only returns the entries that have a parking capacity that is higher/equal than what the user put in the input field. So if you for example put in 1000 as the number, it will only return 3 parking garages that match that filter.
+
+Since the chart is now probably dealing with less information, we also have to update the x and y axis according to the data it now has.
+
+```javascript
+   x.domain(dataSelect.map((parking) => parking.name));
+   y.domain([0, d3.max(parkingData.map((parking) => parking.capacity)) / 0.4]);
+```
 
