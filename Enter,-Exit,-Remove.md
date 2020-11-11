@@ -28,3 +28,5 @@ So, in my visualization I have an option to change the chart based on the minima
   const minCapacity = d3.select("#mincapacity").on("change", filterCapacity);
 ```
 
+I also needed a function to handle the change and do something with the data in the visualization.
+
