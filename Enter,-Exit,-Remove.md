@@ -30,3 +30,21 @@ So, in my visualization I have an option to change the chart based on the minima
 
 I also needed a function to handle the change and do something with the data in the visualization.
 
+```javascript
+  function filterCapacity() {
+    const input = parseInt(this.value);
+
+    let carCountCapacity = 0;
+    let bikeCountCapacity = 0;
+    
+    const dataSelect = parkingData.filter((parking) => {
+      if (parking.capacity >= input) {
+        carCountCapacity += parseInt(parking.capacity);
+        bikeCountCapacity += parseInt(parking.capacity) * 6;
+        return parking;
+      }
+    });
+```
+
+What the first part of the function does is put the value from the input in a variable. It later filters over the data and only returns the entries that have a parking capacity that is higher/equal than what the user put in the input field.
+
