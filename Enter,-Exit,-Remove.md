@@ -55,3 +55,60 @@ Since the chart is now probably dealing with less information, we also have to u
    y.domain([0, d3.max(parkingData.map((parking) => parking.capacity)) / 0.4]);
 ```
 
+```javascript
+    //Select all paths(bars) and join with filtered data
+    const filteredBars = group.selectAll("path").data(dataSelect);
+
+    //Update the current bars
+    filteredBars.attr(
+      "d",
+      d3
+        .arc()
+        .innerRadius(innerRadius)
+        .outerRadius((d) => y(d["capacity"]))
+        .startAngle((d) => x(d.name))
+        .endAngle((d) => x(d.name) + x.bandwidth())
+        .padAngle(0.05)
+        .padRadius(innerRadius)
+    );
+
+    //Add the new bars with the appriopriate attributes
+    filteredBars
+      .enter()
+      .append("path")
+      .attr("cursor", "pointer")
+      .attr("stroke", "white")
+      .attr("stroke-width", "2")
+      .attr("fill", "#A5D878")
+      .attr(
+        "d",
+        d3
+          .arc()
+          .innerRadius(innerRadius)
+          .outerRadius((d) => y(d["capacity"]))
+          .startAngle((d) => x(d.name))
+          .endAngle((d) => x(d.name) + x.bandwidth())
+          .padAngle(0.05)
+          .padRadius(innerRadius)
+      )
+      .on("mouseover", (d) => {
+        tooltip.transition().duration(800).style("opacity", 0.9);
+        tooltip
+          .text("Name: " + d.name)
+          .style("left", d3.event.pageX + "px")
+          .style("top", d3.event.pageY - 28 + "px");
+      })
+      .on("mouseexit", (d) => {		
+        div.transition()		
+            .duration(500)		
+            .style("opacity", 0);	
+    });
+
+    //Update the counter under the chart based on current shown charts.
+    d3.select(".carcap").text(carCountCapacity + " car spots");
+    d3.select(".bikecap").text(bikeCountCapacity + " bike spots");
+
+    filteredBars.exit().remove();
+  }
+```
+
