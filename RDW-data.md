@@ -62,4 +62,16 @@ Then for the last step I wanted to narrow down the data in the dataset because t
 };
 ```
 
-I only took the 5 variables I needed so I don't have that big of a dataset to work with. I probably could've made this function a whole lot more efficient, but I wanted to understand it so I could explain it again.
+I only took the 5 variables I needed so I don't have that big of a dataset to work with. I probably could've made this function a whole lot more efficient, but I wanted to understand it so I could explain it again. 
+
+The final result of an entry in my dataset looks like this
+```javascript
+capacity: 514
+chargingpoints: 2
+coordinates: {
+  latitude: "52.3792458", 
+  longitude: "4.8457198"
+}
+id: "363_BOS"
+name: "Garage Bos en Lommer (Amsterdam)"
+```
