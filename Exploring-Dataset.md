@@ -5,7 +5,7 @@ This exercise is for exploring the datasets that were handed to us and find some
 ## Gebied Dataset
 This dataset is about all the different parking areas in the Netherlands with the purpose of use. 
 [Link to dataset](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg/)
-- There are 3898 parking areas where you have to pay in the Netherlands, thats about 46% of all parking areas.
+- There are 3898 parking areas where you have to pay in the Netherlands, that's about 46% of all parking areas.
 
 ## Specificaties Parkeergebied Dataset
 This dataset is about the parking areas with the corresponding specifications like amount of parking spots, charging option and if its accessible for disabled people.
