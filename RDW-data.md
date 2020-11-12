@@ -27,3 +27,39 @@ usageid: "GARAGEP"
 After getting both of these datasets it was the task to combine these 2 datasets.
 
 ## Combining Datasets
+I had 2 different options to combine datasets, one was fetching the dataset with everything combined. The other one was fetching the 2 datasets separately and combining them together by hand. I chose the second option because I didn't need all the information but only 2 datasets. Luckily Rijk did a lecture about combining 2 standalone datasets together based on a variable that was available in both datasets. I made a function to make this possible.
+
+```javascript
+const combineDataSets = (specifications, geolocations) => {
+  //Find the areaid in both datasets
+  const result = specifications.map((specification) => {
+    const geolocation = geolocations.find(
+      (geolocation) => specification.areaid === geolocation.areaid
+    );
+
+    //put corresponding data in a new key called location
+    specification.location = geolocation;
+    return specification;
+  });
+```
+What the first part of the function does is find the areaid in both datasets and check if these are the same in both sets. It then adds the data from the same areaid into the other datasets so it has the data from both datasets in the same object. After this there were 2 more steps to make.
+```javascript
+  const locationFilter = result.filter((data) => data.location !== undefined);
+```
+For some reason there were some faulty entries that didn't have matching areaid's so I had to filter these out so it would only return the ones that the combined data. 
+
+Then for the last step I wanted to narrow down the data in the dataset because there were still some variables I didn't need for my visualization. 
+```javascript
+ const newDataset = locationFilter.map(data => ({
+    name: data.location.areadesc,
+    id: data.areaid,
+    capacity: parseInt(data.capacity),
+    chargingpoints: parseInt(data.chargingpointcapacity),
+    coordinates: data.location.location
+  }))
+
+  return newDataset;
+};
+```
+
+I only took the 5 variables I needed so I don't have that big of a dataset to work with. I probably could've made this function a whole lot more efficient, but I wanted to understand it so I could explain it again.
