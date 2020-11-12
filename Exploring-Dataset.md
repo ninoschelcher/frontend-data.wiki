@@ -1,6 +1,6 @@
 # Exploring the Dataset
 
-This exercise is for exploring the datasets that were handed to us and find some interesting insights that could be used for our project. I've looked at a few datasets and see what I could find in them. All the datasets come from [here](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official).
+This exercise is for exploring the datasets that were handed to us and look for some interesting insights that could be used for our project. I've looked at a few datasets and see what I could find in them. All the datasets come from [here](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official).
 
 ## Gebied Dataset
 This dataset is about all the different parking areas in the Netherlands with the purpose of use. 
