@@ -28,6 +28,7 @@ On Friday I had a fresh day for figuring out what to do with my concept. I had a
 
 
 ### Monday
+During the weekend I had already started working on my concept and the datavisualization. I already made a start with this so I could work on that more the next week. I had a static circular bar plot set up, something I really wanted to add was some filtering and interactions/transitions. I made it possible to show a tooltip on hover with the name of the parking garage. The rest of the day I was just really fiddling around with transitions and trying to add labels which didn't really work well because a circular bar plot is an interesting chart type.
 
 
 ### Tuesday
