@@ -66,11 +66,17 @@ Since the chart is now probably dealing with less information, we also have to u
    x.domain(dataSelect.map((parking) => parking.name));
    y.domain([0, d3.max(parkingData.map((parking) => parking.capacity)) / 0.4]);
 ```
+The domains also have to be updated, but thats not really different to the initial setup because we're still working with the same variables.
+
+The first thing that has to be done in the next part is make a new variable that selects all the paths/bars from our visualization and join the data from our filter in these bars so I have a new selection to work with.
 
 ```javascript
     //Select all paths(bars) and join with filtered data
     const filteredBars = group.selectAll("path").data(dataSelect);
+```
+We then have to update the current bars that are already in the datavisualization, if this doesn't happen nothing will change.
 
+```javascript
     //Update the current bars
     filteredBars.attr(
       "d",
@@ -83,7 +89,9 @@ Since the chart is now probably dealing with less information, we also have to u
         .padAngle(0.05)
         .padRadius(innerRadius)
     );
-
+```
+Now add the new bars to the visualization, the ones that match the filtered data.
+```javascript
     //Add the new bars with the appriopriate attributes
     filteredBars
       .enter()
@@ -115,7 +123,10 @@ Since the chart is now probably dealing with less information, we also have to u
             .duration(500)		
             .style("opacity", 0);	
     });
+```
+The last two things that need to be done are updating the counter that counts the capacity of the current bars that are still standing in the chart. The other thing is removing the other bars that we don't need with exit & remove, if this doesn't happen it will just overwrite itself and show the other bars still.
 
+```javascript
     //Update the counter under the chart based on current shown charts.
     d3.select(".carcap").text(carCountCapacity + " car spots");
     d3.select(".bikecap").text(bikeCountCapacity + " bike spots");
