@@ -29,3 +29,6 @@ Another way to easily do it is just give the second number the max value of your
 I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
 ## Exercises
+During the project i've made different D3 charts here are pictures of some of them. A few of them are on [vizhub](https://vizhub.com/ninoschelcher) these are just from the course from Curran.
+
+![first concept](https://github.com/ninoschelcher/frontend-data/blob/main/wiki_media/concept/0.3.png)
