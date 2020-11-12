@@ -33,6 +33,19 @@ You're basically saying your lowest value (0) is gonna be 10 pixels, and your ta
 ## General Update Pattern
 I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
+## D3 Json
+In javascript you can fetch json data with fetch. But if you're working with d3 you can use `d3.json` to load in that data and use it immediately. 
+
+```javascript
+const url ="https://maps.amsterdam.nl/open_geodata/geojson.php?KAARTLAAG=GEBIED_STADSDELEN_EXWATER&THEMA=gebiedsindeling";
+
+d3.json(url, (data) => {
+console.log(data) //returns all the data from the url
+})
+
+This was really useful for me because for my map I used external data that didn't need to be transformed so d3.json was a really good feature for this.
+```
+
 ## Maps
 During the project i've worked quite a bit with maps, the first time I fiddled around with it, it was pretty difficult. You have to use some kind of topo/geojson to project your location data on that map. The map uses a projection, and within D3 there are a lot of different projections. 
 
