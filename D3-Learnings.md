@@ -20,6 +20,6 @@ During the last 2 weeks I've worked made a few different charts because I change
 ### Domain
 
 ## General Update Pattern
-
+I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
 ## Exercises
