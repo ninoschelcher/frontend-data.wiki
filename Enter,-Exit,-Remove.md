@@ -5,7 +5,7 @@ So, what enter does is basically indicate that new elements will be added to the
 
 ```javascript
 
-const dataset = ["2","8","3","5","7",]
+const dataset = ["2","8","3","5","7"]
 
 d3.select('body')
   .selectAll('div')
@@ -13,9 +13,21 @@ d3.select('body')
   .enter()
   .append('div'); //D3 now created 5 div's based on the dataset that has been entered.
 ```
-
+It now has 5 div's based on the dataset array that is being used. If we want to update that we can use the exit and remove function.
 
 ### Exit & Remove
+What exit does is return a selection, within this selection the elements are shown which need to be removed from the DOM. Now in this example, for a good reason the data has been updated in some form of interaction and now only contains 3 elements.
+
+```javascript
+const dataset = ["2","8","7"]
+
+d3.select('#content')
+  .selectAll('div')
+  .data(dataset)
+  .exit()
+  .remove();
+```
+Because of exit and remove it will remove all things that do not match the data that has been entered.
 
 ## How did I apply it?
 To make any type of static visualization you already had use `.enter()` to make sure the data from the datasets is being put into the dom. So that wasn't really the hardest thing to do. But after I wanted to add more interaction by filtering out data based on certain inputs I knew I had to do something with an update pattern to change the data based on user input.
