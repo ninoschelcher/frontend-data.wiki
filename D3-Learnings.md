@@ -15,9 +15,15 @@ This basically 'appends' or how I see it: attach something to the body and give 
 ## With different charts come different scales
 During the last 2 weeks I've worked made a few different charts because I changed my concept to something else that needed a different visualization. And something I learned was that different charts have very different scales and different ways how they work, but something that they all have in common is a range and a domain.
 
-### Range
-
 ### Domain
+The domain on a scale is the complete set of values, so lets say I have a dataset with values from 0 to 2400, your domain is gonna look like this
+```javascript
+const scale = d3.scaleLinear()
+  .domain([0, 2400])
+```
+Another way to easily do it is just give the second number the max value of your data with ```javascript .domain([0, d3.max(dataset.map(item => item.value))])```
+
+### Range
 
 ## General Update Pattern
 I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
