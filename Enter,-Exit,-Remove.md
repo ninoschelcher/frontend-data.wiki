@@ -21,11 +21,11 @@ What exit does is return a selection, within this selection the elements are sho
 ```javascript
 const dataset = ["2","8","7"]
 
-d3.select('#content')
+d3.select('body')
   .selectAll('div')
   .data(dataset)
   .exit()
-  .remove();
+  .remove(); //There will be only 3 divs left now
 ```
 Because of exit and remove it will remove all things that do not match the data that has been entered.
 
