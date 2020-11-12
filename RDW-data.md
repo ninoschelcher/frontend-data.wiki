@@ -62,7 +62,7 @@ Then for the last step I wanted to narrow down the data in the dataset because t
 };
 ```
 
-I only took the 5 variables I needed so I don't have that big of a dataset to work with. I probably could've made this function a whole lot more efficient, but I wanted to understand it so I could explain it again. 
+I only took the 5 variables I needed so I don't have that big of a dataset to work with. The variables with numbers had to be turned into numbers and not strings, D3 didn't really like numeric values in strings.. I probably could've made this function a whole lot more efficient, but I wanted to understand it so I could explain it again. 
 
 The final result of an entry in my dataset looks like this
 ```javascript
