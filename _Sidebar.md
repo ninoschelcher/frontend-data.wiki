@@ -1,4 +1,4 @@
-## Functional Programming 
+# Functional Programming 
 
 ### Assignment 📄 
 - [Debriefing Volkskrant](https://github.com/ninoschelcher/frontend-data/wiki/Debriefing-Volkskrant)
@@ -15,7 +15,7 @@
 - [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs1)
 - [Reflection]()
 
-## Frontend Data
+# Frontend Data
 
 ### Assignment 📄 
 - [New sketches for concept](https://github.com/ninoschelcher/frontend-data/wiki/New-concept-sketches)
