@@ -10,7 +10,7 @@ After brainstorming and looking at all the datasets I thought that electric cars
 
 ## Is electric charging in Amsterdam parking spaces an accessible option?
 
-After browsing through the different datasets that were available I already noticed that there weren't a lot of charging points in garages, from my own experience i've noticed that outside 'De ring' there isn't that big of a opportunity to charge your car, while in the centre there are a lot of charging points for people but in comparison to the amount of people that want to charge their car its not that much, you'll almost be fighting for a place.
+After browsing through the different datasets that were available I already noticed that there weren't a lot of charging points in garages, from my own experience I've noticed that outside 'De ring' there isn't that big of a opportunity to charge your car, while in the centre there are a lot of charging points for people. But in comparison to the amount of people that want to charge their car it's not that much, you'll almost be fighting for a place.
 
 ***
 
