@@ -42,9 +42,10 @@ const url ="https://maps.amsterdam.nl/open_geodata/geojson.php?KAARTLAAG=GEBIED_
 d3.json(url, (data) => {
 console.log(data) //returns all the data from the url
 })
+```
 
 This was really useful for me because for my map I used external geojson data from Amsterdam that didn't need to be transformed so d3.json was a really good feature for this.
-```
+
 
 ## Maps
 During the project i've worked quite a bit with maps, the first time I fiddled around with it, it was pretty difficult. You have to use some kind of topo/geojson to project your location data on that map. The map uses a projection, and within D3 there are a lot of different projections. 
