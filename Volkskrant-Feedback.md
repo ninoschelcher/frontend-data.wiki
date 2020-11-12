@@ -6,4 +6,4 @@ The specific feedback I received was this:
 
 
 ## What now?
-I think I need to change my research question a bit.
+I had a call with Laurens talking about what I can do next, and I decided to form a new research question that I was gonna use for my visualization.
