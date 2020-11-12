@@ -10,10 +10,14 @@ const mainSVG = d3.select('body')
      .attr('height','400')
      .attr('fill', 'red')
 ```
-This basically 'appends' or how I see it: attach something to the body and give a width and height + a nice color to fill it in with.
+This basically 'appends' or how I see it: attach something to the body and give a width and height + a nice color to fill it in with. Loads of different things are possible, instead of appending a svg you can append a h1 and use the text() attribute to give it text.
 
 ## With different charts come different scales
+During the last 2 weeks I've worked made a few different charts because I changed my concept to something else that needed a different visualization. And something I learned was that different charts have very different scales and different ways how they work, but something that they all have in common is a range and a domain.
 
+### Range
+
+### Domain
 
 ## General Update Pattern
 
