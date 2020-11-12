@@ -36,8 +36,9 @@ Luckily on Tuesday Laurens showed everyone how to filter data in your visualizat
 
 
 ### Wednesday
-
+On Wednesday it was all about finding more extra little things to add to the visualization.
 
 ### Thursday
+Thursday was wiki-day for me, I needed to update a lot of stuff in my wiki.
 
 ### Friday
