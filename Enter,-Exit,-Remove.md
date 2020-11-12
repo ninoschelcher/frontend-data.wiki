@@ -136,3 +136,5 @@ The last two things that need to be done are updating the counter that counts th
   }
 ```
 
+The update pattern was not the easiest thing to understand, it took me a few hours to understand and implement it in my own visualization.
+
