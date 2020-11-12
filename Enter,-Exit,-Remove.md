@@ -74,7 +74,7 @@ The first thing that has to be done in the next part is make a new variable that
     //Select all paths(bars) and join with filtered data
     const filteredBars = group.selectAll("path").data(dataSelect);
 ```
-We then have to update the current bars that are already in the datavisualization, if this doesn't happen nothing will change.
+We then have to update the current bars that are already in the datavisualization, if this doesn't happen nothing will change. If I add this code and a exit remove at the end, it will just remove the bars that don't match the criteria and it will look like the chart just hides them because the ones that are left won't take up the rest of the chart.
 
 ```javascript
     //Update the current bars
@@ -90,9 +90,10 @@ We then have to update the current bars that are already in the datavisualizatio
         .padRadius(innerRadius)
     );
 ```
-Now add the new bars to the visualization, the ones that match the filtered data.
+Now add the new bars to the visualization, the ones that match the filtered data. I still need to apply all the styling and radius for these bars cause they don't know what they are.
+
 ```javascript
-    //Add the new bars with the appriopriate attributes
+    //Add the new bars with the appropriate attributes
     filteredBars
       .enter()
       .append("path")
