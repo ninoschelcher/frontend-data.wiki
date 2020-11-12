@@ -32,6 +32,7 @@ During the weekend I had already started working on my concept and the datavisua
 
 
 ### Tuesday
+Luckily on Tuesday Laurens showed everyone how to filter data in your visualization using a simple checkbox. This gave me a really good base on understanding how to use the update pattern and filter out some data in my visualization. After the lecture I fiddled a bit more with the code he made and transformed/applied it to my own project. What I did was make a input field that updates the chart, after I got this done it gave me a real boost on working further on the project.
 
 
 ### Wednesday
