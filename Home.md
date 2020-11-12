@@ -24,7 +24,8 @@
 
 ### Code & Research 🔎
 - [Enter, Exit, Remove](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
-- [D3 learnings](https://github.com/ninoschelcher/frontend-data/wiki/D3-Learnings)
+- [D3-Learnings](https://github.com/ninoschelcher/frontend-data/wiki/D3-Learnings)
+- [Changing RDW Data](https://github.com/ninoschelcher/frontend-data/wiki/RDW-data)
 
 ### Log & Reflection 🙇 
 - [Daily Logs](https://github.com/ninoschelcher/frontend-data/wiki/Daily-Logs)
