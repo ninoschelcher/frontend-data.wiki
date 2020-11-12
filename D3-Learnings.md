@@ -28,6 +28,8 @@ Another way to easily do it is just give the second number the max value of your
 ## General Update Pattern
 I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
+## Maps
+
 ## Exercises
 During the project i've made different D3 charts here are pictures of some of them. A few of them are on [vizhub](https://vizhub.com/ninoschelcher) these are just from the course from Curran.
 
