@@ -34,6 +34,7 @@ You're basically saying your lowest value (0) is gonna be 10 pixels, and your ta
 I've explained the general update pattern on [this page](https://github.com/ninoschelcher/frontend-data/wiki/Enter,-Exit,-Remove)
 
 ## Maps
+During the project i've worked quite a bit with maps, the first time I fiddled around with it, it was pretty difficult. You have to use some kind of topo/geojson to project your location data on that map.
 
 ## Exercises
 During the project i've made different D3 charts here are pictures of some of them. A few of them are on [vizhub](https://vizhub.com/ninoschelcher) these are just from the course from Curran.
