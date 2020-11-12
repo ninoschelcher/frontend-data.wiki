@@ -12,8 +12,10 @@ const mainSVG = d3.select('body')
 ```
 This basically 'appends' or how I see it: attach something to the body and give a width and height + a nice color to fill it in with.
 
+## With different charts come different scales
+
+
 ## General Update Pattern
 
-## With different charts come different scales
 
 ## Exercises
