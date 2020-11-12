@@ -43,7 +43,7 @@ d3.json(url, (data) => {
 console.log(data) //returns all the data from the url
 })
 
-This was really useful for me because for my map I used external data that didn't need to be transformed so d3.json was a really good feature for this.
+This was really useful for me because for my map I used external geojson data from Amsterdam that didn't need to be transformed so d3.json was a really good feature for this.
 ```
 
 ## Maps
