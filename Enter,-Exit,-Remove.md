@@ -78,7 +78,7 @@ The first thing that has to be done in the next part is make a new variable that
 
 ```javascript
     //Select all paths(bars) and join with filtered data
-    const filteredBars = group.selectAll("path").data(dataSelect);
+    const filteredBars = group.selectAll("path").data(newData);
 ```
 We then have to update the current bars that are already in the datavisualization, if this doesn't happen nothing will change. If I add this code and a exit remove at the end, it will just remove the bars that don't match the criteria and it will look like the chart just hides them because the ones that are left won't take up the rest of the chart.
 
