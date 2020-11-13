@@ -43,18 +43,24 @@ So, in my visualization I have an option to change the chart based on the minima
 I also needed a function to handle the change and do something with the data in the visualization.
 
 ```javascript
-  function filterCapacity() {
+    function filterCapacity() {
+    //Check the value from the input field
     const input = parseInt(this.value);
 
+    //Make 2 variables that are being updated on every new input
     let carCountCapacity = 0;
     let bikeCountCapacity = 0;
-    
-    const dataSelect = parkingData.filter((parking) => {
+    let garageCapacity = 0;
+
+    //Filter the dataset based on user input + add up the capacity from the entries that are left
+    // Source: https://vizhub.com/Razpudding/c2a9c9b4fde84816931c404951c79873
+    const newData = parkingData.filter((parking) => {
       if (parking.capacity >= input) {
         carCountCapacity += parseInt(parking.capacity);
         bikeCountCapacity += parseInt(parking.capacity) * 6;
+        garageCapacity++
         return parking;
-      }
+      } 
     });
 ```
 
@@ -63,8 +69,8 @@ What the first part of the function does is put the value from the input in a va
 Since the chart is now probably dealing with less information, we also have to update the x and y axis according to the data it now has.
 
 ```javascript
-   x.domain(dataSelect.map((parking) => parking.name));
-   y.domain([0, d3.max(parkingData.map((parking) => parking.capacity)) / 0.4]);
+    x.domain(newData.map((parking) => parking.name));
+    y.domain([0, d3.max(parkingData.map((parking) => parking.capacity)) / 0.4]);
 ```
 The domains also have to be updated, but thats not really different to the initial setup because we're still working with the same variables.
 
